@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эволюция бизнес‑идей: 50 лет инноваций</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #4a6fa5;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #ff9a9e;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            display: flex;
+            margin-bottom: 40px;
+            justify-content: var(--justify);
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            max-width: 450px;
+            width: 100%;
+            transform: translateY(var(--transform-y));
+        }
+
+        .year {
+            font-weight: bold;
+            font-size: 1.4rem;
+            color: #e74c3c;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            font-size: 1.1rem;
+        }
+
+        .icon {
+            font-size: 2rem;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        /* Правая сторона */
+        .right {
+            --justify: flex-end;
+        }
+        .right .timeline-content {
+            text-align: right;
+        }
+        .right .icon {
+            order: 2;
+            margin-left: 15px;
+            margin-right: 0;
+        }
+
+        /* Левая сторона */
+        .left {
+            --justify: flex-start;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 30px;
+            }
+            .timeline-item {
+                justify-content: flex-start;
+            }
+            .right .timeline-content,
+            .left .timeline-content {
+                margin-left: 60px;
+            }
+            .year {
+                font-size: 1.2rem;
+            }
+            .description {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Эволюция бизнес‑идей: 50 лет инноваций</h1>
+        <p>Путешествие сквозь время: от первых стартапов до цифровых гигантов</p>
+    </header>
+
+    <div class="timeline">
+        <div class="timeline-item left" style="--transform-y: -20px;">
+            <div class="icon">🏭</div>
+            <div class="timeline-content">
+                <div class="year">1974</div>
+                <div class="description">Появление первых кооперативов в СССР — первые шаги к предпринимательству в условиях плановой экономики.</div>
+            </div>
+        </div>
+
+        <div class="timeline-item right" style="--transform-y: 20px;">
+            <div class="icon">💻</div>
+            <div class="timeline-content">
+                <div class="year">1984</div>
+                <div class="description">Революция персональных компьютеров: Apple выпускает Macintosh. Начинается эра домашних ПК и новых бизнес‑возможностей.</div>
+            </div>
+        </div>
+
+        <div class="timeline-item left" style="--transform-y: -20px;">
+            <div class="icon">💸</div>
+            <div class="timeline-content">
+                <div class="year">1994</div>
+                <div class="description">Создание первых интернет‑магазинов. Amazon основан Джеффом Безосом — начало эпохи электронной коммерции.</div>
+            </div>
+        </div>
+
+        <div class="timeline-item right" style="--transform-y: 20px;">
+            <div class="icon">📱</div>
+            <div class="timeline-content">
+                <div class="year">2004</div>
+                <div class="description">Запуск Facebook. Социальные сети становятся мощным инструментом для маркетинга и создания бизнес‑сообществ.</div>
+            </div>
+        </div>
+
+        <div class="timeline-item left" style="--transform-y: -20px;">
+            <div class="icon">🚀</div>
+            <div class="timeline-content">
+                <div class="year">2014</div>
+                <div class="description">Взлёт стартапов в сфере sharing economy: Uber, Airbnb. Новая модель ведения бизнеса — совместное использование ресурсов.</div>
+            </div>
+        </div>
+
+        <div class="timeline-item right" style="--transform-y: 20px;">
+            <div class="icon">🤖</div>
+            <div class="timeline-content">
+                <div class="year">2024</div>
+                <div class="description">Искусственный интеллект и автоматизация становятся основой бизнес‑процессов. Массовый переход на удалённые и гибридные модели работы.</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
